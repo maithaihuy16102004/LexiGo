@@ -1,0 +1,112 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "LexiGo.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "LexiGo.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/LexiGo.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/LexiGo.Application.dll": {}
+        }
+      },
+      "LexiGo.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/LexiGo.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/LexiGo.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LexiGo.Application/1.0.0": {
+      "type": "project",
+      "path": "../LexiGo.Application/LexiGo.Application.csproj",
+      "msbuildProject": "../LexiGo.Application/LexiGo.Application.csproj"
+    },
+    "LexiGo.Domain/1.0.0": {
+      "type": "project",
+      "path": "../LexiGo.Domain/LexiGo.Domain.csproj",
+      "msbuildProject": "../LexiGo.Domain/LexiGo.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "LexiGo.Application >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\maithaihuy\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "D:\\FC VIBE\\LexiGo\\backend\\src\\LexiGo.Infrastructure\\LexiGo.Infrastructure.csproj",
+      "projectName": "LexiGo.Infrastructure",
+      "projectPath": "D:\\FC VIBE\\LexiGo\\backend\\src\\LexiGo.Infrastructure\\LexiGo.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\maithaihuy\\.nuget\\packages\\",
+      "outputPath": "D:\\FC VIBE\\LexiGo\\backend\\src\\LexiGo.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\maithaihuy\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "D:\\FC VIBE\\LexiGo\\backend\\src\\LexiGo.Application\\LexiGo.Application.csproj": {
+              "projectPath": "D:\\FC VIBE\\LexiGo\\backend\\src\\LexiGo.Application\\LexiGo.Application.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.420/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

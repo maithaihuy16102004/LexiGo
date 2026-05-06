@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "LexiGo.Domain/1.0.0": {
+        "runtime": {
+          "LexiGo.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "LexiGo.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

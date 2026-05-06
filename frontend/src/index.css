@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Tạm thời để trống mọi cấu hình khác để xác định nguyên nhân crash */
+@theme {
+  --color-primary: #3b82f6;
+  --color-background: #ffffff;
+}
+
+body {
+  @apply bg-white text-slate-900;
+  font-family: sans-serif;
+}

@@ -1,0 +1,14 @@
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.AssemblyInfoInputs.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.AssemblyInfo.cs
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.csproj.CoreCompileInputs.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\bin\Debug\net8.0\LexiGo.DataAccess.deps.json
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\bin\Debug\net8.0\LexiGo.DataAccess.runtimeconfig.json
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\bin\Debug\net8.0\LexiGo.DataAccess.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\bin\Debug\net8.0\LexiGo.DataAccess.pdb
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.csproj.AssemblyReference.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\refint\LexiGo.DataAccess.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.pdb
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\LexiGo.DataAccess.genruntimeconfig.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.DataAccess\obj\Debug\net8.0\ref\LexiGo.DataAccess.dll

@@ -1,0 +1,15 @@
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\bin\Debug\net8.0\LexiGo.Application.deps.json
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\bin\Debug\net8.0\LexiGo.Application.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\bin\Debug\net8.0\LexiGo.Application.pdb
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\bin\Debug\net8.0\LexiGo.Domain.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\bin\Debug\net8.0\LexiGo.Domain.pdb
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.csproj.AssemblyReference.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.AssemblyInfoInputs.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.AssemblyInfo.cs
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.csproj.CoreCompileInputs.cache
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.A.1B901786.Up2Date
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\refint\LexiGo.Application.dll
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\LexiGo.Application.pdb
+D:\FC VIBE\LexiGo\backend\src\LexiGo.Application\obj\Debug\net8.0\ref\LexiGo.Application.dll

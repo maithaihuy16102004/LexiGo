@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.Domain", "src\LexiGo.Domain\LexiGo.Domain.csproj", "{7C244556-3F8D-4BBA-B2A4-345EDFF3D004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.Application", "src\LexiGo.Application\LexiGo.Application.csproj", "{D0437CD7-ED4C-4256-93C9-E9781F093FE3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.Infrastructure", "src\LexiGo.Infrastructure\LexiGo.Infrastructure.csproj", "{864A8D16-D9AF-4CEC-AE32-C3479CF687B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.Api", "src\LexiGo.Api\LexiGo.Api.csproj", "{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.Services", "src\LexiGo.Services\LexiGo.Services.csproj", "{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LexiGo.DataAccess", "src\LexiGo.DataAccess\LexiGo.DataAccess.csproj", "{4F314CE1-9530-4D3E-9E12-9ED86F43B67C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C244556-3F8D-4BBA-B2A4-345EDFF3D004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C244556-3F8D-4BBA-B2A4-345EDFF3D004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C244556-3F8D-4BBA-B2A4-345EDFF3D004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C244556-3F8D-4BBA-B2A4-345EDFF3D004}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0437CD7-ED4C-4256-93C9-E9781F093FE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0437CD7-ED4C-4256-93C9-E9781F093FE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0437CD7-ED4C-4256-93C9-E9781F093FE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0437CD7-ED4C-4256-93C9-E9781F093FE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{864A8D16-D9AF-4CEC-AE32-C3479CF687B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{864A8D16-D9AF-4CEC-AE32-C3479CF687B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{864A8D16-D9AF-4CEC-AE32-C3479CF687B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{864A8D16-D9AF-4CEC-AE32-C3479CF687B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4F314CE1-9530-4D3E-9E12-9ED86F43B67C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4F314CE1-9530-4D3E-9E12-9ED86F43B67C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4F314CE1-9530-4D3E-9E12-9ED86F43B67C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4F314CE1-9530-4D3E-9E12-9ED86F43B67C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7C244556-3F8D-4BBA-B2A4-345EDFF3D004} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+		{D0437CD7-ED4C-4256-93C9-E9781F093FE3} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+		{864A8D16-D9AF-4CEC-AE32-C3479CF687B8} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+		{37054B3C-5E03-4D26-9CD1-9F037E8F6ACE} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+		{7DFDE2B0-7FFC-49A0-A0F7-9E34600F4067} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+		{4F314CE1-9530-4D3E-9E12-9ED86F43B67C} = {BEAABA8B-0D72-4B3D-866C-1406BDCEC6BE}
+	EndGlobalSection
+EndGlobal

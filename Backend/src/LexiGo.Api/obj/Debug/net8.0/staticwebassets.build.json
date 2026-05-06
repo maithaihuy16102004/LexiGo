@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "QRP1sDxcrXWERtIxlT5Z5ny7d2QR0dEwfatDzlpUpy8=",
+  "Source": "LexiGo.Api",
+  "BasePath": "_content/LexiGo.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

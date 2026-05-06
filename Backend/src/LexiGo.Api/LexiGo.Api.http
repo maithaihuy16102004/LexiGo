@@ -1,0 +1,6 @@
+@LexiGo.Api_HostAddress = http://localhost:5080
+
+GET {{LexiGo.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
